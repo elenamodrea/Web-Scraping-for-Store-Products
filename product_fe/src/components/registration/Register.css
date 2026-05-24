@@ -1,0 +1,30 @@
+.centerStyle {
+    background: linear-gradient(135deg, #B2D9E6, #E6F3F7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.paperStyle {
+    padding: 60px;
+    height: 78vh;
+    width: 450px;
+    background-color: #E3F3F8;
+    border-radius: 10px;
+}
+
+.avatarStyle {
+    background-color: #B2D9E6;
+}
+
+.btnstyle {
+    margin: 8px 0;
+    background-color: #b2d9e6;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.spacingStyle {
+    margin-top: 20px;
+}
